@@ -14,8 +14,8 @@ Cookability is a personal project that helps answer an everyday question: what s
 <div class="row justify-content-center">
     <div class="col-sm-10">
         <video controls playsinline preload="metadata" aria-label="Cookability full app demo" class="img-fluid rounded z-depth-1" style="display: block; width: 100%; max-height: 75vh;">
-            <source src="{{ '/assets/video/cookability/cookability-demo.mp4' | relative_url }}" type="video/mp4">
-            Your browser does not support embedded video. <a href="{{ '/assets/video/cookability/cookability-demo.mp4' | relative_url }}">Watch the Cookability demo.</a>
+            <source src="/assets/video/cookability/cookability-demo.mp4" type="video/mp4">
+            Your browser does not support embedded video. <a href="/assets/video/cookability/cookability-demo.mp4">Watch the Cookability demo.</a>
         </video>
     </div>
 </div>

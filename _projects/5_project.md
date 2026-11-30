@@ -46,7 +46,7 @@ We first modeled and simulated the legs following a circular foot path, with the
 <div class="row justify-content-center">
     <div class="col-sm-10 mt-3 mt-md-0">
         <video autoplay loop muted playsinline aria-label="Robotic chicken gait simulation" class="img-fluid rounded z-depth-1" style="display: block; width: 100%;">
-            <source src="{{ '/assets/video/robotic_chicken/sim.mp4' | relative_url }}" type="video/mp4">
+            <source src="/assets/video/robotic_chicken/sim.mp4" type="video/mp4">
         </video>
     </div>
 </div>
@@ -59,7 +59,7 @@ We then built the physical robot and ran it on a rail fixture, changing the numb
 <div class="row justify-content-center">
     <div class="col-sm-8 mt-3 mt-md-0">
         <video autoplay loop muted playsinline aria-label="Robotic chicken running" class="img-fluid rounded z-depth-1" style="display: block; width: 100%;">
-            <source src="{{ '/assets/video/robotic_chicken/run1.mp4' | relative_url }}" type="video/mp4">
+            <source src="/assets/video/robotic_chicken/run1.mp4" type="video/mp4">
         </video>
     </div>
 </div>
@@ -67,7 +67,7 @@ We then built the physical robot and ran it on a rail fixture, changing the numb
 <div class="row justify-content-center">
     <div class="col-sm-8 mt-3">
         <video autoplay loop muted playsinline aria-label="Robotic chicken running on the rail" class="img-fluid rounded z-depth-1" style="display: block; width: 100%;">
-            <source src="{{ '/assets/video/robotic_chicken/run2.mp4' | relative_url }}" type="video/mp4">
+            <source src="/assets/video/robotic_chicken/run2.mp4" type="video/mp4">
         </video>
     </div>
 </div>
