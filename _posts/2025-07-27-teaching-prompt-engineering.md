@@ -102,11 +102,11 @@ After the main presentation, participants split into **4 specialized breakout ro
 
 **View Online (PDF Viewer):**
 
-<iframe src="{{ '/assets/pdf/The Art of Prompting.pdf' | relative_url }}" width="100%" height="600px" style="border: none;">
-  <p>Your browser does not support iframes. <a href="{{ '/assets/pdf/The Art of Prompting.pdf' | relative_url }}">Download the PDF</a> instead.</p>
+<iframe src="/assets/pdf/The%20Art%20of%20Prompting.pdf" width="100%" height="600px" style="border: none;">
+  <p>Your browser does not support iframes. <a href="/assets/pdf/The%20Art%20of%20Prompting.pdf">Download the PDF</a> instead.</p>
 </iframe>
 
-<!-- - **[PDF Slides]({{ '/assets/pdf/The Art of Prompting.pdf' | relative_url }})** - Best for viewing and sharing If i want a direct download link -->
+<!-- - **[PDF Slides](/assets/pdf/The%20Art%20of%20Prompting.pdf)** - Best for viewing and sharing If i want a direct download link -->
 
 ### Interactive Exercises
 
@@ -147,7 +147,7 @@ The enthusiasm and rapid progress of the attendees reinforced my belief that pro
 
 All course materials are available for download: -->
 
-<!-- - **[Presentation Slides]({{ '/assets/pdf/The Art of Prompting.pdf' | relative_url }})** - Complete slide deck -->
+<!-- - **[Presentation Slides](/assets/pdf/The%20Art%20of%20Prompting.pdf)** - Complete slide deck -->
 
 ## Acknowledgments
 
