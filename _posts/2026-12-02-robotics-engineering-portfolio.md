@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "My Robotics & Engineering Portfolio"
-date: 2026-12-03 10:00:00
+date: 2026-12-02 10:00:00
 description: "A short video showing robotics, product development, AI, and computer vision projects from my time at MIT."
 tags: robotics computer-vision AI product-development MIT
 categories: robotics
