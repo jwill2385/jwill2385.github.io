@@ -18,7 +18,7 @@ As a visionary leader at the intersection of technology and business, Jadal Will
 
 Jadal is an adept problem solver with a keen eye for business opportunities. With a track record of founding startups and fostering collaborative teams, Jadal thrives on tackling complex challenges head-on, driven by a passion to engineer meaningful societal impact. Check out some of Jadal's projects below.
 
-🎥 **New:** [Watch my Robotics & Engineering Portfolio video]({% post_url 2026-12-01-robotics-engineering-portfolio %})
+🎥 **New:** [Watch my Robotics & Engineering Portfolio video]({% post_url 2026-12-02-robotics-engineering-portfolio %})
 
 <div class="row row-cols-1 row-cols-md-2">
   <div class="col mb-4 text-center">
