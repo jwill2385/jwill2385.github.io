@@ -17,7 +17,7 @@ I put together this short video highlighting some of these projects.
 <div style="max-width: 400px; margin: 20px auto;">
   <iframe
     style="width: 100%; aspect-ratio: 9 / 16; border: 0;"
-    src="https://www.youtube.com/embed/F9OnSRjEQP0"
+    src="https://www.youtube.com/embed/7GdGowwxKPU"
     title="Robotics & Engineering Portfolio"
     allow="accelerometer; autoplay; clipboard-write;
            encrypted-media; gyroscope; picture-in-picture;
@@ -26,7 +26,7 @@ I put together this short video highlighting some of these projects.
   </iframe>
 </div>
 
-<p class="text-center"><a href="https://youtube.com/shorts/F9OnSRjEQP0" target="_blank" rel="noopener">Watch on YouTube</a></p>
+<p class="text-center"><a href="https://youtube.com/shorts/7GdGowwxKPU" target="_blank" rel="noopener">Watch on YouTube</a></p>
 
 ## Industrial Robotics & Intelligent Systems
 
